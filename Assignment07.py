@@ -28,7 +28,7 @@ menu_choice: str ='' # Hold the choice made by the user.
 
 class Person:
     """
-    A collection of processing layer functions that work with Json files
+    A class to define a person in a course
     ChangeLog: (Who, When, What)
     SRowse,1.1.2030,Created Class
     """
